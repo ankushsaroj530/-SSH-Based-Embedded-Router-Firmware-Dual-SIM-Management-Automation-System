@@ -1,59 +1,58 @@
-🚀 **Project: SSH-Based Embedded Router Firmware & Dual-SIM Management Automation System**
 
-I developed a Python-based automation system for remotely managing and testing multiple embedded routers running OpenWrt.
+# SSH Firmware Management System
 
-The main objective of this project is to reduce manual testing efforts, automate repetitive router operations, and improve the efficiency and reliability of embedded device testing.
+## Project Description
 
-**🔧 Key Features & Implementation:**
+A Python-based application developed on Windows
+to remotely manage Embedded Linux devices using SSH.
 
-🔹 **SSH-Based Remote Management**
-- Established remote connections with embedded routers using Python and SSH.
-- Executed Linux commands remotely.
-- Monitored router status and system resources.
+## Features
 
-🔹 **Multi-Router Management**
-- Managed multiple routers through a single Python application.
-- Identified individual routers using IP and MAC addresses.
-- Handled routers with initially shared IP addresses.
+1. SSH connection
+2. Device connectivity checking
+3. Firmware upload
+4. File download
+5. Remote Linux command execution
+6. CPU, RAM and storage monitoring
+7. Firmware integrity verification
+8. Remote firmware update script
+9. Remote device reboot
+10. CSV report generation
 
-🔹 **Dual-SIM Testing & Configuration**
-- Automated SIM1 and SIM2 status checking.
-- Implemented AUTO and MANUAL SIM configuration workflows.
-- Saved configurations and performed read-back verification.
-- Monitored modem status through modemwatch.
+## Technologies
 
-🔹 **Firmware Management**
-- Automated firmware file transfer using SCP.
-- Implemented manually confirmed firmware flashing.
-- Monitored router reboot and reconnection.
-- Performed post-flash firmware version verification.
+- Windows 10
+- Python 3.12
+- Ubuntu WSL
+- Paramiko
+- OpenSSH
+- SFTP
+- SHA-256
 
-🔹 **Connection Recovery & Monitoring**
-- Handled SSH connection failures.
-- Implemented reconnection handling.
-- Monitored router health and operation status.
+## Installation
 
-🔹 **Test Reporting**
-- Collected individual router test results.
-- Displayed PASS/FAIL status for different operations.
+Install dependencies:
 
-**💻 Technologies & Tools Used:**
-- Python
-- OpenWrt
-- SSH
-- SCP
-- Linux Shell Commands
-- Windows CMD
-- Embedded Linux
-- Dual-SIM Cellular Modem
-- Firmware Testing & Automation
+python -m pip install -r requirements.txt
 
-**📌 Key Learning & Outcome:**
+## Run Application
 
-This project helped me gain practical experience in embedded Linux, remote device management, firmware operations, dual-SIM testing, network communication, and Python-based test automation.
+python main.py
 
-It also strengthened my understanding of how hardware, firmware, modem functionality, and software automation work together in an embedded networking device.
+## Project Architecture
 
-Looking forward to exploring more advanced embedded testing and industrial automation techniques.
+Windows Laptop
+    |
+    | SSH / SFTP
+    |
+Embedded Linux Device
+    |
+    | Firmware Management
+    |
+Update Scripts and Reports
 
-#EmbeddedSystems #PythonAutomation #FirmwareTesting #OpenWrt #EmbeddedLinux #SSH #RouterTesting #SIMTesting #HardwareTesting #TestAutomation #IoT #Networking
+## Important
+
+The included update script only stages firmware.
+Actual hardware flashing requires a device-specific
+update procedure.
